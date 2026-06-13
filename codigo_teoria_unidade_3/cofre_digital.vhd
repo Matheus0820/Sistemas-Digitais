@@ -3,13 +3,13 @@ use IEEE.STD_LOGIC_1164.ALL;
 
 entity cofre_digital is
     port (
-        clk            : in  STD_LOGIC;
-        vs             : in  STD_LOGIC;
-        senha_digitada : in  STD_LOGIC_VECTOR(5 downto 0);
-        lb             : out STD_LOGIC;
-        bq             : out STD_LOGIC;
-        pcs            : out STD_LOGIC;
-        seg_out        : out STD_LOGIC_VECTOR(6 downto 0) 
+        clk            : in  STD_LOGIC;                     -- 50 MHz
+        vs             : in  STD_LOGIC;                     -- SW: verificar senha
+        senha_digitada : in  STD_LOGIC_VECTOR(5 downto 0); -- SW: senha
+        lb             : out STD_LOGIC;                     -- LED: liberado
+        bq             : out STD_LOGIC;                     -- LED: bloqueado
+        pcs            : out STD_LOGIC;                     -- LED: processo
+        seg_out        : out STD_LOGIC_VECTOR(6 downto 0)  -- Display 7 seg
     );
 end entity cofre_digital;
 
@@ -59,7 +59,6 @@ architecture Structural of cofre_digital is
     end component;
 
     -- Sinais de interconexão
-
     -- Bloco de Controle -> Datapath
     signal s_load_senha  : STD_LOGIC;
     signal s_clear_senha : STD_LOGIC;
@@ -77,6 +76,7 @@ architecture Structural of cofre_digital is
     signal s_dados_decoder : STD_LOGIC_VECTOR(3 downto 0);
 
 begin
+    -- Instância do Bloco de Controle (FSM)
     U_CONTROLE : bloco_controle
         port map (
             clk         => clk,
@@ -95,6 +95,7 @@ begin
             pcs         => pcs
         );
 
+    -- Instância do Bloco Operacional (Datapath)
     U_DATAPATH : datapath
         port map (
             clk             => clk,
@@ -111,6 +112,7 @@ begin
             dados_decoder   => s_dados_decoder
         );
 
+    -- Instância do Decoder -> Display 7 segmentos
     U_DECODER : decoder_7seg
         port map (
             bcd     => s_dados_decoder,
