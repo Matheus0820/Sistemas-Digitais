@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\matheus.ramos.703\Documents\projeto_unidade_3\simulation\qsim
+vcofre_digital
+Z1 !s100 <67V]oaOHU@LY=ELK5K5g1
+Z2 IWWg9EJaVHfAbEPXkj_AHJ0
+Z3 V=9]CKUKSGIjR0CIJmD;__1
+Z4 dC:\Users\matheus.ramos.703\Documents\projeto_unidade_3\simulation\qsim
+Z5 w1781633701
+Z6 8cofre_digital.vo
+Z7 Fcofre_digital.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|cofre_digital.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1781633702.533000
+Z12 !s107 cofre_digital.vo|
+!s101 -O0
+vcofre_digital_vlg_check_tst
+!i10b 1
+Z13 !s100 OVKUEhhH3[T]:86cD8mF_1
+Z14 IITP5[7njH1n0h]M8>mRUT1
+Z15 VCSU<XPZQDBJ2BbonBnHIR3
+R4
+R5
+Z16 8cofre_digital.vt
+Z17 Fcofre_digital.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z18 !s108 1781633702.584000
+Z19 !s107 cofre_digital.vt|
+Z20 !s90 -work|work|cofre_digital.vt|
+!s101 -O0
+R10
+vcofre_digital_vlg_sample_tst
+!i10b 1
+Z21 !s100 ;?[iNbzElR<I42NTmV9SU0
+Z22 I733cgA45]<zThYBWh6b^N3
+Z23 V=BcCn`X63cFSg[hlN92g=1
+R4
+R5
+R16
+R17
+L0 29
+R8
+r1
+!s85 0
+31
+R18
+R19
+R20
+!s101 -O0
+R10
+vcofre_digital_vlg_vec_tst
+!i10b 1
+!s100 7oFcP_AC8@DMn3_H_cc6`0
+IUVQD=ka9ZSOa3QbebXkjA2
+Z24 V^DWa:KJekNcFEcm2DhchP0
+R4
+R5
+R16
+R17
+Z25 L0 344
+R8
+r1
+!s85 0
+31
+R18
+R19
+R20
+!s101 -O0
+R10

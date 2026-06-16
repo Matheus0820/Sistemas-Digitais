@@ -1,0 +1,330 @@
+|cofre_digital
+clk => bloco_controle:U_CONTROLE.clk
+clk => datapath:U_DATAPATH.clk
+vs => bloco_controle:U_CONTROLE.vs
+senha_digitada[0] => datapath:U_DATAPATH.senha_digitada[0]
+senha_digitada[1] => datapath:U_DATAPATH.senha_digitada[1]
+senha_digitada[2] => datapath:U_DATAPATH.senha_digitada[2]
+senha_digitada[3] => datapath:U_DATAPATH.senha_digitada[3]
+senha_digitada[4] => datapath:U_DATAPATH.senha_digitada[4]
+senha_digitada[5] => datapath:U_DATAPATH.senha_digitada[5]
+lb <= bloco_controle:U_CONTROLE.lb
+bq <= bloco_controle:U_CONTROLE.bq
+pcs <= bloco_controle:U_CONTROLE.pcs
+seg_out[0] <= decoder_7seg:U_DECODER.saida[0]
+seg_out[1] <= decoder_7seg:U_DECODER.saida[1]
+seg_out[2] <= decoder_7seg:U_DECODER.saida[2]
+seg_out[3] <= decoder_7seg:U_DECODER.saida[3]
+seg_out[4] <= decoder_7seg:U_DECODER.saida[4]
+seg_out[5] <= decoder_7seg:U_DECODER.saida[5]
+seg_out[6] <= decoder_7seg:U_DECODER.saida[6]
+
+
+|cofre_digital|bloco_controle:U_CONTROLE
+clk => s0.CLK
+clk => s1.CLK
+clk => s2.CLK
+vs => n2.IN0
+vs => n2.IN0
+vs => n2.IN0
+vs => n1.IN1
+vs => n0.IN0
+vs => n1.IN0
+sc => n1.IN0
+sc => n0.IN1
+sc => n1.IN1
+sc => n2.IN1
+ctm => n2.IN1
+ctm => n1.IN1
+ctm => n1.IN1
+ctm => n2.IN1
+fim_9s => n2.IN1
+load_senha <= load_senha.DB_MAX_OUTPUT_PORT_TYPE
+clear_senha <= clear_senha.DB_MAX_OUTPUT_PORT_TYPE
+load_tent <= load_tent.DB_MAX_OUTPUT_PORT_TYPE
+clear_tent <= clear_tent.DB_MAX_OUTPUT_PORT_TYPE
+load_temp <= load_temp.DB_MAX_OUTPUT_PORT_TYPE
+clear_temp <= clear_temp.DB_MAX_OUTPUT_PORT_TYPE
+lb <= lb.DB_MAX_OUTPUT_PORT_TYPE
+bq <= bq.DB_MAX_OUTPUT_PORT_TYPE
+pcs <= pcs.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|datapath:U_DATAPATH
+clk => contador_clock_pulso_1s:PULSO_1S.clk
+clk => registrador_6bits:REG_SENHA.clk
+clk => registrador_2bits:REG_TENT.clk
+clk => registrador_4bits:REG_TEMP.clk
+senha_digitada[0] => registrador_6bits:REG_SENHA.d[0]
+senha_digitada[1] => registrador_6bits:REG_SENHA.d[1]
+senha_digitada[2] => registrador_6bits:REG_SENHA.d[2]
+senha_digitada[3] => registrador_6bits:REG_SENHA.d[3]
+senha_digitada[4] => registrador_6bits:REG_SENHA.d[4]
+senha_digitada[5] => registrador_6bits:REG_SENHA.d[5]
+load_senha => registrador_6bits:REG_SENHA.load
+clear_senha => registrador_6bits:REG_SENHA.rst
+load_tent => registrador_2bits:REG_TENT.load
+clear_tent => registrador_2bits:REG_TENT.rst
+load_temp => registrador_4bits:REG_TEMP.load
+clear_temp => contador_clock_pulso_1s:PULSO_1S.clear
+clear_temp => registrador_4bits:REG_TEMP.rst
+senha_correta <= comparador_6bits:COMP_SENHA.igual
+cont_tent_menor <= comparador_2bits:COMP_TENT.menor
+fim_9s <= comparador_4bits:COMP_TEMP.fim_9s
+dados_decoder[0] <= registrador_4bits:REG_TEMP.q[0]
+dados_decoder[1] <= registrador_4bits:REG_TEMP.q[1]
+dados_decoder[2] <= registrador_4bits:REG_TEMP.q[2]
+dados_decoder[3] <= registrador_4bits:REG_TEMP.q[3]
+
+
+|cofre_digital|datapath:U_DATAPATH|contador_clock_pulso_1s:PULSO_1S
+clk => clk_internal.CLK
+clk => contador[0].CLK
+clk => contador[1].CLK
+clk => contador[2].CLK
+clk => contador[3].CLK
+clk => contador[4].CLK
+clk => contador[5].CLK
+clk => contador[6].CLK
+clk => contador[7].CLK
+clk => contador[8].CLK
+clk => contador[9].CLK
+clk => contador[10].CLK
+clk => contador[11].CLK
+clk => contador[12].CLK
+clk => contador[13].CLK
+clk => contador[14].CLK
+clk => contador[15].CLK
+clk => contador[16].CLK
+clk => contador[17].CLK
+clk => contador[18].CLK
+clk => contador[19].CLK
+clk => contador[20].CLK
+clk => contador[21].CLK
+clk => contador[22].CLK
+clk => contador[23].CLK
+clk => contador[24].CLK
+clk => contador[25].CLK
+clear => clk_internal.ACLR
+clear => contador[0].ACLR
+clear => contador[1].ACLR
+clear => contador[2].ACLR
+clear => contador[3].ACLR
+clear => contador[4].ACLR
+clear => contador[5].ACLR
+clear => contador[6].ACLR
+clear => contador[7].ACLR
+clear => contador[8].ACLR
+clear => contador[9].ACLR
+clear => contador[10].ACLR
+clear => contador[11].ACLR
+clear => contador[12].ACLR
+clear => contador[13].ACLR
+clear => contador[14].ACLR
+clear => contador[15].ACLR
+clear => contador[16].ACLR
+clear => contador[17].ACLR
+clear => contador[18].ACLR
+clear => contador[19].ACLR
+clear => contador[20].ACLR
+clear => contador[21].ACLR
+clear => contador[22].ACLR
+clear => contador[23].ACLR
+clear => contador[24].ACLR
+clear => contador[25].ACLR
+clk_1s <= clk_internal.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|datapath:U_DATAPATH|registrador_6bits:REG_SENHA
+clk => q[0]~reg0.CLK
+clk => q[1]~reg0.CLK
+clk => q[2]~reg0.CLK
+clk => q[3]~reg0.CLK
+clk => q[4]~reg0.CLK
+clk => q[5]~reg0.CLK
+rst => q[0]~reg0.ACLR
+rst => q[1]~reg0.ACLR
+rst => q[2]~reg0.ACLR
+rst => q[3]~reg0.ACLR
+rst => q[4]~reg0.ACLR
+rst => q[5]~reg0.ACLR
+load => q[0]~reg0.ENA
+load => q[1]~reg0.ENA
+load => q[2]~reg0.ENA
+load => q[3]~reg0.ENA
+load => q[4]~reg0.ENA
+load => q[5]~reg0.ENA
+d[0] => q[0]~reg0.DATAIN
+d[1] => q[1]~reg0.DATAIN
+d[2] => q[2]~reg0.DATAIN
+d[3] => q[3]~reg0.DATAIN
+d[4] => q[4]~reg0.DATAIN
+d[5] => q[5]~reg0.DATAIN
+q[0] <= q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= q[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= q[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[4] <= q[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[5] <= q[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|datapath:U_DATAPATH|comparador_6bits:COMP_SENHA
+a[0] => Equal0.IN5
+a[0] => LessThan0.IN6
+a[0] => LessThan1.IN6
+a[1] => Equal0.IN4
+a[1] => LessThan0.IN5
+a[1] => LessThan1.IN5
+a[2] => Equal0.IN3
+a[2] => LessThan0.IN4
+a[2] => LessThan1.IN4
+a[3] => Equal0.IN2
+a[3] => LessThan0.IN3
+a[3] => LessThan1.IN3
+a[4] => Equal0.IN1
+a[4] => LessThan0.IN2
+a[4] => LessThan1.IN2
+a[5] => Equal0.IN0
+a[5] => LessThan0.IN1
+a[5] => LessThan1.IN1
+b[0] => Equal0.IN11
+b[0] => LessThan0.IN12
+b[0] => LessThan1.IN12
+b[1] => Equal0.IN10
+b[1] => LessThan0.IN11
+b[1] => LessThan1.IN11
+b[2] => Equal0.IN9
+b[2] => LessThan0.IN10
+b[2] => LessThan1.IN10
+b[3] => Equal0.IN8
+b[3] => LessThan0.IN9
+b[3] => LessThan1.IN9
+b[4] => Equal0.IN7
+b[4] => LessThan0.IN8
+b[4] => LessThan1.IN8
+b[5] => Equal0.IN6
+b[5] => LessThan0.IN7
+b[5] => LessThan1.IN7
+igual <= Equal0.DB_MAX_OUTPUT_PORT_TYPE
+maior <= LessThan0.DB_MAX_OUTPUT_PORT_TYPE
+menor <= LessThan1.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|datapath:U_DATAPATH|incrementador_2bits:INC_TENT
+entrada[0] => Add0.IN4
+entrada[1] => Add0.IN3
+saida[0] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+saida[1] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|datapath:U_DATAPATH|registrador_2bits:REG_TENT
+clk => q[0]~reg0.CLK
+clk => q[1]~reg0.CLK
+rst => q[0]~reg0.ACLR
+rst => q[1]~reg0.ACLR
+load => q[0]~reg0.ENA
+load => q[1]~reg0.ENA
+d[0] => q[0]~reg0.DATAIN
+d[1] => q[1]~reg0.DATAIN
+q[0] <= q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|datapath:U_DATAPATH|comparador_2bits:COMP_TENT
+a[0] => Equal0.IN1
+a[0] => LessThan0.IN2
+a[0] => LessThan1.IN2
+a[1] => Equal0.IN0
+a[1] => LessThan0.IN1
+a[1] => LessThan1.IN1
+b[0] => Equal0.IN3
+b[0] => LessThan0.IN4
+b[0] => LessThan1.IN4
+b[1] => Equal0.IN2
+b[1] => LessThan0.IN3
+b[1] => LessThan1.IN3
+igual <= Equal0.DB_MAX_OUTPUT_PORT_TYPE
+maior <= LessThan0.DB_MAX_OUTPUT_PORT_TYPE
+menor <= LessThan1.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|datapath:U_DATAPATH|decrementador_4bits:DEC_TEMP
+entrada[0] => Add0.IN8
+entrada[1] => Add0.IN7
+entrada[2] => Add0.IN6
+entrada[3] => Add0.IN5
+saida[0] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+saida[1] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+saida[2] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+saida[3] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|datapath:U_DATAPATH|registrador_4bits:REG_TEMP
+clk => q[0]~reg0.CLK
+clk => q[1]~reg0.CLK
+clk => q[2]~reg0.CLK
+clk => q[3]~reg0.CLK
+rst => q[0]~reg0.PRESET
+rst => q[1]~reg0.ACLR
+rst => q[2]~reg0.ACLR
+rst => q[3]~reg0.PRESET
+load => q[3]~reg0.ENA
+load => q[0]~reg0.ENA
+load => q[1]~reg0.ENA
+load => q[2]~reg0.ENA
+d[0] => q[0]~reg0.DATAIN
+d[1] => q[1]~reg0.DATAIN
+d[2] => q[2]~reg0.DATAIN
+d[3] => q[3]~reg0.DATAIN
+q[0] <= q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= q[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= q[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|datapath:U_DATAPATH|comparador_4bits:COMP_TEMP
+entrada[0] => Equal0.IN3
+entrada[1] => Equal0.IN2
+entrada[2] => Equal0.IN1
+entrada[3] => Equal0.IN0
+fim_9s <= Equal0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|cofre_digital|decoder_7seg:U_DECODER
+entrada[0] => Mux0.IN19
+entrada[0] => Mux1.IN19
+entrada[0] => Mux2.IN19
+entrada[0] => Mux3.IN19
+entrada[0] => Mux4.IN19
+entrada[0] => Mux5.IN19
+entrada[0] => Mux6.IN19
+entrada[1] => Mux0.IN18
+entrada[1] => Mux1.IN18
+entrada[1] => Mux2.IN18
+entrada[1] => Mux3.IN18
+entrada[1] => Mux4.IN18
+entrada[1] => Mux5.IN18
+entrada[1] => Mux6.IN18
+entrada[2] => Mux0.IN17
+entrada[2] => Mux1.IN17
+entrada[2] => Mux2.IN17
+entrada[2] => Mux3.IN17
+entrada[2] => Mux4.IN17
+entrada[2] => Mux5.IN17
+entrada[2] => Mux6.IN17
+entrada[3] => Mux0.IN16
+entrada[3] => Mux1.IN16
+entrada[3] => Mux2.IN16
+entrada[3] => Mux3.IN16
+entrada[3] => Mux4.IN16
+entrada[3] => Mux5.IN16
+entrada[3] => Mux6.IN16
+saida[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+saida[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+saida[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+saida[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+saida[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+saida[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+saida[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
