@@ -1,5 +1,5 @@
 EDA Netlist Writer report for cofre_digital
-Tue Jun 16 15:15:01 2026
+Tue Jun 16 17:03:39 2026
 Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
 
 
@@ -36,7 +36,7 @@ applicable agreement for further details.
 +-------------------------------------------------------------------+
 ; EDA Netlist Writer Summary                                        ;
 +---------------------------+---------------------------------------+
-; EDA Netlist Writer Status ; Successful - Tue Jun 16 15:15:01 2026 ;
+; EDA Netlist Writer Status ; Successful - Tue Jun 16 17:03:39 2026 ;
 ; Revision Name             ; cofre_digital                         ;
 ; Top-level Entity Name     ; cofre_digital                         ;
 ; Family                    ; Cyclone II                            ;
@@ -65,13 +65,13 @@ applicable agreement for further details.
 +---------------------------------------------------------------------------------------------------+---------------------------+
 
 
-+---------------------------------------------------------------------------------------------+
-; Simulation Generated Files                                                                  ;
-+---------------------------------------------------------------------------------------------+
-; Generated Files                                                                             ;
-+---------------------------------------------------------------------------------------------+
-; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/simulation/modelsim/cofre_digital.vo ;
-+---------------------------------------------------------------------------------------------+
++-----------------------------------------------------------------------------------------------------------+
+; Simulation Generated Files                                                                                ;
++-----------------------------------------------------------------------------------------------------------+
+; Generated Files                                                                                           ;
++-----------------------------------------------------------------------------------------------------------+
+; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/simulation/modelsim/cofre_digital.vo ;
++-----------------------------------------------------------------------------------------------------------+
 
 
 +-----------------------------+
@@ -80,13 +80,13 @@ applicable agreement for further details.
 Info: *******************************************************************
 Info: Running Quartus II 64-Bit EDA Netlist Writer
     Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
-    Info: Processing started: Tue Jun 16 15:15:01 2026
-Info: Command: quartus_eda --functional=on --simulation=on --tool=modelsim_oem --format=verilog cofre_digital -c cofre_digital
-Info (204019): Generated file cofre_digital.vo in folder "C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/simulation/modelsim/" for EDA simulation tool
+    Info: Processing started: Tue Jun 16 17:03:39 2026
+Info: Command: quartus_eda --read_settings_files=off --write_settings_files=off cofre_digital -c cofre_digital
+Info (204019): Generated file cofre_digital.vo in folder "C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/simulation/modelsim/" for EDA simulation tool
 Info: Quartus II 64-Bit EDA Netlist Writer was successful. 0 errors, 0 warnings
-    Info: Peak virtual memory: 4528 megabytes
-    Info: Processing ended: Tue Jun 16 15:15:01 2026
+    Info: Peak virtual memory: 4531 megabytes
+    Info: Processing ended: Tue Jun 16 17:03:39 2026
     Info: Elapsed time: 00:00:00
-    Info: Total CPU time (on all processors): 00:00:01
+    Info: Total CPU time (on all processors): 00:00:00
 
 

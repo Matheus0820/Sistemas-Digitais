@@ -24,12 +24,15 @@ architecture Gates of bloco_controle is
     signal s2, s1, s0 : STD_LOGIC := '0';   -- estado atual
     signal n2, n1, n0 : STD_LOGIC;          -- próximo estado
 begin
-    -- Expressões do próximo estado 
-    n2 <= (((NOT s2) AND s1 AND (NOT s0)) AND (((NOT vs) AND (NOT sc) AND (NOT ctm)) OR (vs AND (NOT sc)) OR (vs AND ctm))) OR ((s2 AND (NOT s1) AND (NOT s0)) AND (vs OR (NOT fim_9s)));
+    n2 <= (((NOT s2) AND s1 AND (NOT s0)) AND ((NOT sc) AND (NOT ctm)))
+          OR ((s2 AND (NOT s1) AND (NOT s0)) AND (vs OR (NOT fim_9s)));
 
-    n1 <= ((NOT s2) AND vs AND s0) OR (((NOT s2) AND s1 AND (NOT s0)) AND (sc AND (NOT ctm))) OR (((NOT s2) AND s1 AND (NOT s0)) AND ((NOT vs) AND (NOT sc) AND ctm));
+    n1 <= ((NOT s2) AND vs AND s0)
+          OR (((NOT s2) AND s1 AND (NOT s0)) AND sc);
 
-    n0 <= ((NOT s2) AND (NOT s1) AND (NOT s0)) OR ((NOT s2) AND s1 AND ((NOT vs) OR sc));
+    n0 <= ((NOT s2) AND (NOT s1) AND (NOT s0))
+          OR (((NOT s2) AND s1 AND (NOT s0)) AND sc)
+          OR ((NOT s2) AND s1 AND s0 AND vs);
 
     -- Registrador de estado
     P_REG : process(clk)
@@ -41,16 +44,16 @@ begin
         end if;
     end process;
 
-    -- Sinais de saida 
+    -- Sinais de saida - leds
     lb          <= (NOT s2) AND s1 AND s0;
     bq          <= s2 AND (NOT s1) AND (NOT s0);
     pcs         <= (NOT s2) AND ((NOT s1) OR (NOT s0));
 
-    -- Sinais de controle do datapath
+	 -- saidas para o datapath
     load_senha  <= (NOT s2) AND (NOT s1) AND s0;
     clear_senha <= (NOT s2) AND (NOT s1) AND (NOT s0);
     load_tent   <= (NOT s2) AND s1 AND (NOT s0);
-    clear_tent  <= (NOT s2) AND (NOT s1) AND (NOT s0);
+    clear_tent  <= ((NOT s2) AND s1 AND s0) OR (s2 AND (NOT s1) AND (NOT s0));
     load_temp   <= s2 AND (NOT s1) AND (NOT s0);
     clear_temp  <= (NOT s2) AND (NOT s1) AND (NOT s0);
 

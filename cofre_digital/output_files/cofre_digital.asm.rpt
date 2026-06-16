@@ -1,5 +1,5 @@
 Assembler report for cofre_digital
-Tue Jun 16 15:08:54 2026
+Tue Jun 16 17:03:37 2026
 Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
 
 
@@ -10,8 +10,8 @@ Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edit
   2. Assembler Summary
   3. Assembler Settings
   4. Assembler Generated Files
-  5. Assembler Device Options: C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/output_files/cofre_digital.sof
-  6. Assembler Device Options: C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/output_files/cofre_digital.pof
+  5. Assembler Device Options: C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/output_files/cofre_digital.sof
+  6. Assembler Device Options: C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/output_files/cofre_digital.pof
   7. Assembler Messages
 
 
@@ -38,7 +38,7 @@ applicable agreement for further details.
 +---------------------------------------------------------------+
 ; Assembler Summary                                             ;
 +-----------------------+---------------------------------------+
-; Assembler Status      ; Successful - Tue Jun 16 15:08:54 2026 ;
+; Assembler Status      ; Successful - Tue Jun 16 17:03:37 2026 ;
 ; Revision Name         ; cofre_digital                         ;
 ; Top-level Entity Name ; cofre_digital                         ;
 ; Family                ; Cyclone II                            ;
@@ -78,37 +78,37 @@ applicable agreement for further details.
 +-----------------------------------------------------------------------------+----------+---------------+
 
 
-+---------------------------------------------------------------------------------------+
-; Assembler Generated Files                                                             ;
-+---------------------------------------------------------------------------------------+
-; File Name                                                                             ;
-+---------------------------------------------------------------------------------------+
-; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/output_files/cofre_digital.sof ;
-; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/output_files/cofre_digital.pof ;
-+---------------------------------------------------------------------------------------+
++-----------------------------------------------------------------------------------------------------+
+; Assembler Generated Files                                                                           ;
++-----------------------------------------------------------------------------------------------------+
+; File Name                                                                                           ;
++-----------------------------------------------------------------------------------------------------+
+; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/output_files/cofre_digital.sof ;
+; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/output_files/cofre_digital.pof ;
++-----------------------------------------------------------------------------------------------------+
 
 
-+-----------------------------------------------------------------------------------------------------------------+
-; Assembler Device Options: C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/output_files/cofre_digital.sof ;
-+----------------+------------------------------------------------------------------------------------------------+
-; Option         ; Setting                                                                                        ;
-+----------------+------------------------------------------------------------------------------------------------+
-; Device         ; EP2C35F672C6                                                                                   ;
-; JTAG usercode  ; 0x002FE1F6                                                                                     ;
-; Checksum       ; 0x002FE1F6                                                                                     ;
-+----------------+------------------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Assembler Device Options: C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/output_files/cofre_digital.sof ;
++----------------+--------------------------------------------------------------------------------------------------------------+
+; Option         ; Setting                                                                                                      ;
++----------------+--------------------------------------------------------------------------------------------------------------+
+; Device         ; EP2C35F672C6                                                                                                 ;
+; JTAG usercode  ; 0x002FE05D                                                                                                   ;
+; Checksum       ; 0x002FE05D                                                                                                   ;
++----------------+--------------------------------------------------------------------------------------------------------------+
 
 
-+-----------------------------------------------------------------------------------------------------------------+
-; Assembler Device Options: C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/output_files/cofre_digital.pof ;
-+--------------------+--------------------------------------------------------------------------------------------+
-; Option             ; Setting                                                                                    ;
-+--------------------+--------------------------------------------------------------------------------------------+
-; Device             ; EPCS16                                                                                     ;
-; JTAG usercode      ; 0x00000000                                                                                 ;
-; Checksum           ; 0x1C77405C                                                                                 ;
-; Compression Ratio  ; 3                                                                                          ;
-+--------------------+--------------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Assembler Device Options: C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/output_files/cofre_digital.pof ;
++--------------------+----------------------------------------------------------------------------------------------------------+
+; Option             ; Setting                                                                                                  ;
++--------------------+----------------------------------------------------------------------------------------------------------+
+; Device             ; EPCS16                                                                                                   ;
+; JTAG usercode      ; 0x00000000                                                                                               ;
+; Checksum           ; 0x1C77FE0D                                                                                               ;
+; Compression Ratio  ; 3                                                                                                        ;
++--------------------+----------------------------------------------------------------------------------------------------------+
 
 
 +--------------------+
@@ -117,13 +117,13 @@ applicable agreement for further details.
 Info: *******************************************************************
 Info: Running Quartus II 64-Bit Assembler
     Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
-    Info: Processing started: Tue Jun 16 15:08:52 2026
+    Info: Processing started: Tue Jun 16 17:03:35 2026
 Info: Command: quartus_asm --read_settings_files=off --write_settings_files=off cofre_digital -c cofre_digital
 Info (115031): Writing out detailed assembly data for power analysis
 Info (115030): Assembler is generating device programming files
 Info: Quartus II 64-Bit Assembler was successful. 0 errors, 0 warnings
-    Info: Peak virtual memory: 4577 megabytes
-    Info: Processing ended: Tue Jun 16 15:08:54 2026
+    Info: Peak virtual memory: 4573 megabytes
+    Info: Processing ended: Tue Jun 16 17:03:37 2026
     Info: Elapsed time: 00:00:02
     Info: Total CPU time (on all processors): 00:00:02
 

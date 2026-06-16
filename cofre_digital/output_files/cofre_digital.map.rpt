@@ -1,5 +1,5 @@
 Analysis & Synthesis report for cofre_digital
-Tue Jun 16 15:08:41 2026
+Tue Jun 16 17:03:28 2026
 Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
 
 
@@ -45,13 +45,13 @@ applicable agreement for further details.
 +--------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Tue Jun 16 15:08:41 2026           ;
+; Analysis & Synthesis Status        ; Successful - Tue Jun 16 17:03:28 2026           ;
 ; Quartus II 64-Bit Version          ; 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition ;
 ; Revision Name                      ; cofre_digital                                   ;
 ; Top-level Entity Name              ; cofre_digital                                   ;
 ; Family                             ; Cyclone II                                      ;
-; Total logic elements               ; 38                                              ;
-;     Total combinational functions  ; 32                                              ;
+; Total logic elements               ; 35                                              ;
+;     Total combinational functions  ; 29                                              ;
 ;     Dedicated logic registers      ; 15                                              ;
 ; Total registers                    ; 15                                              ;
 ; Total pins                         ; 18                                              ;
@@ -158,25 +158,25 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +----------------------------+--------+
 
 
-+---------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Source Files Read                                                                                                                              ;
-+----------------------------------+-----------------+-----------------+------------------------------------------------------------------------------------+---------+
-; File Name with User-Entered Path ; Used in Netlist ; File Type       ; File Name with Absolute Path                                                       ; Library ;
-+----------------------------------+-----------------+-----------------+------------------------------------------------------------------------------------+---------+
-; cofre_digital.vhd                ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/cofre_digital.vhd           ;         ;
-; registrador_6bits.vhd            ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/registrador_6bits.vhd       ;         ;
-; registrador_4bits.vhd            ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/registrador_4bits.vhd       ;         ;
-; registrador_2bits.vhd            ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/registrador_2bits.vhd       ;         ;
-; incrementador_2bits.vhd          ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/incrementador_2bits.vhd     ;         ;
-; decrementador_4bits.vhd          ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/decrementador_4bits.vhd     ;         ;
-; decoder_7seg.vhd                 ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/decoder_7seg.vhd            ;         ;
-; datapath.vhd                     ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/datapath.vhd                ;         ;
-; contador_clock_pulso_1s.vhd      ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/contador_clock_pulso_1s.vhd ;         ;
-; comparador_6bits.vhd             ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/comparador_6bits.vhd        ;         ;
-; comparador_4bits.vhd             ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/comparador_4bits.vhd        ;         ;
-; comparador_2bits.vhd             ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/comparador_2bits.vhd        ;         ;
-; bloco_controle.vhd               ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/projeto_unidade_3/bloco_controle.vhd          ;         ;
-+----------------------------------+-----------------+-----------------+------------------------------------------------------------------------------------+---------+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                            ;
++----------------------------------+-----------------+-----------------+--------------------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type       ; File Name with Absolute Path                                                                     ; Library ;
++----------------------------------+-----------------+-----------------+--------------------------------------------------------------------------------------------------+---------+
+; cofre_digital.vhd                ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/cofre_digital.vhd           ;         ;
+; registrador_6bits.vhd            ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/registrador_6bits.vhd       ;         ;
+; registrador_4bits.vhd            ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/registrador_4bits.vhd       ;         ;
+; registrador_2bits.vhd            ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/registrador_2bits.vhd       ;         ;
+; incrementador_2bits.vhd          ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/incrementador_2bits.vhd     ;         ;
+; decrementador_4bits.vhd          ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/decrementador_4bits.vhd     ;         ;
+; decoder_7seg.vhd                 ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/decoder_7seg.vhd            ;         ;
+; datapath.vhd                     ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/datapath.vhd                ;         ;
+; contador_clock_pulso_1s.vhd      ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/contador_clock_pulso_1s.vhd ;         ;
+; comparador_6bits.vhd             ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/comparador_6bits.vhd        ;         ;
+; comparador_4bits.vhd             ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/comparador_4bits.vhd        ;         ;
+; comparador_2bits.vhd             ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/comparador_2bits.vhd        ;         ;
+; bloco_controle.vhd               ; yes             ; User VHDL File  ; C:/Users/matheus.ramos.703/Documents/Sistemas-Digitais/cofre_digital/bloco_controle.vhd          ;         ;
++----------------------------------+-----------------+-----------------+--------------------------------------------------------------------------------------------------+---------+
 
 
 +-----------------------------------------------------+
@@ -184,16 +184,16 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +---------------------------------------------+-------+
 ; Resource                                    ; Usage ;
 +---------------------------------------------+-------+
-; Estimated Total logic elements              ; 38    ;
+; Estimated Total logic elements              ; 35    ;
 ;                                             ;       ;
-; Total combinational functions               ; 32    ;
+; Total combinational functions               ; 29    ;
 ; Logic element usage by number of LUT inputs ;       ;
-;     -- 4 input functions                    ; 16    ;
-;     -- 3 input functions                    ; 12    ;
+;     -- 4 input functions                    ; 17    ;
+;     -- 3 input functions                    ; 8     ;
 ;     -- <=2 input functions                  ; 4     ;
 ;                                             ;       ;
 ; Logic elements by mode                      ;       ;
-;     -- normal mode                          ; 32    ;
+;     -- normal mode                          ; 29    ;
 ;     -- arithmetic mode                      ; 0     ;
 ;                                             ;       ;
 ; Total registers                             ; 15    ;
@@ -204,7 +204,7 @@ Parallel compilation was disabled, but you have multiple processors available. E
 ; Embedded Multiplier 9-bit elements          ; 0     ;
 ; Maximum fan-out node                        ; clk   ;
 ; Maximum fan-out                             ; 15    ;
-; Total fan-out                               ; 169   ;
+; Total fan-out                               ; 161   ;
 ; Average fan-out                             ; 2.60  ;
 +---------------------------------------------+-------+
 
@@ -214,8 +214,8 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +--------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+-----------------------------------------------------------------+--------------+
 ; Compilation Hierarchy Node           ; LC Combinationals ; LC Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                             ; Library Name ;
 +--------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+-----------------------------------------------------------------+--------------+
-; |cofre_digital                       ; 32 (0)            ; 15 (0)       ; 0           ; 0            ; 0       ; 0         ; 18   ; 0            ; |cofre_digital                                                  ; work         ;
-;    |bloco_controle:U_CONTROLE|       ; 17 (17)           ; 3 (3)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |cofre_digital|bloco_controle:U_CONTROLE                        ; work         ;
+; |cofre_digital                       ; 29 (0)            ; 15 (0)       ; 0           ; 0            ; 0       ; 0         ; 18   ; 0            ; |cofre_digital                                                  ; work         ;
+;    |bloco_controle:U_CONTROLE|       ; 14 (14)           ; 3 (3)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |cofre_digital|bloco_controle:U_CONTROLE                        ; work         ;
 ;    |datapath:U_DATAPATH|             ; 8 (0)             ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |cofre_digital|datapath:U_DATAPATH                              ; work         ;
 ;       |comparador_6bits:COMP_SENHA|  ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |cofre_digital|datapath:U_DATAPATH|comparador_6bits:COMP_SENHA  ; work         ;
 ;       |decrementador_4bits:DEC_TEMP| ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |cofre_digital|datapath:U_DATAPATH|decrementador_4bits:DEC_TEMP ; work         ;
@@ -304,7 +304,7 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 Info: *******************************************************************
 Info: Running Quartus II 64-Bit Analysis & Synthesis
     Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
-    Info: Processing started: Tue Jun 16 15:08:39 2026
+    Info: Processing started: Tue Jun 16 17:03:27 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off cofre_digital -c cofre_digital
 Warning (20028): Parallel compilation is not licensed and has been disabled
 Info (12021): Found 2 design units, including 1 entities, in source file cofre_digital.vhd
@@ -368,14 +368,14 @@ Info (13000): Registers with preset signals will power-up high
 Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 56 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 53 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 8 input pins
     Info (21059): Implemented 10 output pins
-    Info (21061): Implemented 38 logic cells
+    Info (21061): Implemented 35 logic cells
 Info: Quartus II 64-Bit Analysis & Synthesis was successful. 0 errors, 6 warnings
     Info: Peak virtual memory: 4651 megabytes
-    Info: Processing ended: Tue Jun 16 15:08:41 2026
-    Info: Elapsed time: 00:00:02
+    Info: Processing ended: Tue Jun 16 17:03:28 2026
+    Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:02
 
 
